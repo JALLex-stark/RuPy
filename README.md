@@ -2,9 +2,10 @@
 
 Русскоязычный Python (RuPy) и минималистичная тёмная песочница с автодополнением как в VS Code, встроенным словарём, вводом `>>>` прямо в консоли и понятными ошибками.
 
-<img width="1919" height="983" alt="RuPy_jofTtmhX3I" src="https://github.com/user-attachments/assets/d8b2d58e-7ef9-4533-864f-f07b6ad0c509" />
-<img width="1920" height="990" alt="RuPy_qKnF65l2ZD" src="https://github.com/user-attachments/assets/f177a3dc-fe11-44f8-9aa4-247cd8a2f8ad" />
-<img width="1920" height="983" alt="RuPy_n4Zl7uh6Mn" src="https://github.com/user-attachments/assets/1e5a1992-a166-49ab-bba1-7e66d84ac104" />
+<img width="1919" height="1014" alt="2ppwFBk0pS" src="https://github.com/user-attachments/assets/ef074e02-3b46-48f8-ac43-c469039a01f0" />
+<img width="518" height="451" alt="RuPy_2qIKPBYCSh" src="https://github.com/user-attachments/assets/36feef3d-0ca0-4edf-95cd-d0c41f9e806d" />
+<img width="1920" height="1040" alt="RuPy_xzZ2WzazR5" src="https://github.com/user-attachments/assets/dea03891-f4e6-41c9-ad19-3544730736b4" />
+<img width="747" height="684" alt="RuPy_YmSovy3w15" src="https://github.com/user-attachments/assets/42df29f3-9737-447a-9e1b-83609521b57a" />
 
 ## Как скачать и запустить
 - **Windows (.exe):** скачай `RuPy.exe` из репозитория (или из вкладки **Releases**).
